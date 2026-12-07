@@ -21,3 +21,7 @@ wallets/
 
 # Misc
 .final_notes
+
+# Claude-created working files (universal issue tracker pointer)
+.claude/
+AGENTS.md
